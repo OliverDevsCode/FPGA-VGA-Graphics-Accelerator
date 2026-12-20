@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/sys1/Documents/VGA/VGA/VGA_CONTROLLER_VGA_CONTROLLER_sch_tb_isim_beh1.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="numeric_std" />
+            <top_module name="std_logic_1164" />
+            <top_module name="textio" />
+            <top_module name="vcomponents" />
+            <top_module name="vga_controller_vga_controller_sch_tb" />
+            <top_module name="vital_primitives" />
+            <top_module name="vital_timing" />
+            <top_module name="vpkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="22" />
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/red" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">red</obj_property>
+      <obj_property name="ObjectShortName">red</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/green" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">green</obj_property>
+      <obj_property name="ObjectShortName">green</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/blue" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">blue</obj_property>
+      <obj_property name="ObjectShortName">blue</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/v_sync" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">v_sync</obj_property>
+      <obj_property name="ObjectShortName">v_sync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/h_sync" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">h_sync</obj_property>
+      <obj_property name="ObjectShortName">h_sync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/red_in" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">red_in</obj_property>
+      <obj_property name="ObjectShortName">red_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/green_in" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">green_in</obj_property>
+      <obj_property name="ObjectShortName">green_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/blue_in" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">blue_in</obj_property>
+      <obj_property name="ObjectShortName">blue_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/clr" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clr</obj_property>
+      <obj_property name="ObjectShortName">clr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/half_period" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">half_period</obj_property>
+      <obj_property name="ObjectShortName">half_period</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_3/ce" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ce</obj_property>
+      <obj_property name="ObjectShortName">ce</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_3/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_3/clr" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clr</obj_property>
+      <obj_property name="ObjectShortName">clr</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider22" type="divider">
+      <obj_property name="label">H_SYNC</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_4/eq" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">eq</obj_property>
+      <obj_property name="ObjectShortName">eq</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_4/a" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">a[15:0]</obj_property>
+      <obj_property name="ObjectShortName">a[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_4/b" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">b[15:0]</obj_property>
+      <obj_property name="ObjectShortName">b[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider51" type="divider">
+      <obj_property name="label">V_SYNC</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_15/a" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">a[15:0]</obj_property>
+      <obj_property name="ObjectShortName">a[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_15/b" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">b[15:0]</obj_property>
+      <obj_property name="ObjectShortName">b[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/vga_controller_vga_controller_sch_tb/UUT/XLXI_15/eq" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">eq</obj_property>
+      <obj_property name="ObjectShortName">eq</obj_property>
+   </wvobject>
+</wave_config>

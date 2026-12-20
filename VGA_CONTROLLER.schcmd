@@ -1,0 +1,27 @@
+select figure at 438 374 8 -wires -sn=1
+select figure at 201 403 8 -wires -sn=1
+select figure at 184 412 8 -wires -sn=1
+select figure at 1504 178 8 -wires -sn=1
+select figure at 1489 149 8 -wires -sn=1
+select figure at 619 204 8 -wires -sn=1
+update symbols incrementer
+select figure at 724 345 8 -wires -sn=1
+select figure at 937 321 8 -wires -sn=1
+delete selection -sn=1
+select figure at 1045 286 8 -wires -sn=1
+delete selection -sn=1
+select figure at 966 438 8 -wires -sn=1
+move instance at 880 400 to 928 592 R0 -keepConn -sn=1
+select figure at 923 409 8 -wires -sn=1
+add autowire 880 384 1040 240 8 -sn=1
+select figure at 1004 1486 8 -wires -sn=1
+delete selection -sn=1
+select figure at 1037 1442 8 -wires -sn=1
+select figure at 1060 1422 8 -wires -sn=1
+delete selection -sn=1
+select figure at 1066 1285 8 -wires -sn=1
+select figure at 1060 1296 8 -wires -sn=1
+delete selection -sn=1
+select figure at -914 447 8 -wires -sn=1
+add autowire 960 1552 1152 1296 8 -sn=1
+select figure at 996 1273 8 -wires -sn=1

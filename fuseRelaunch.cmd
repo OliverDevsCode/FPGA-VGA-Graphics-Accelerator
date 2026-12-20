@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -o "/home/sys1/Documents/VGA_3/VGA/VGA_INTERFACE_VGA_INTERFACE_sch_tb_isim_beh.exe" -prj "/home/sys1/Documents/VGA_3/VGA/VGA_INTERFACE_VGA_INTERFACE_sch_tb_beh.prj" "work.VGA_INTERFACE_VGA_INTERFACE_sch_tb" "work.glbl" 

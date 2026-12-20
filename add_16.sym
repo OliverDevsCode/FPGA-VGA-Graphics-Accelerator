@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="add_16">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2022-3-28T9:52:59</timestamp>
+    <pin polarity="Input" x="0" y="-272" name="A(15:0)" />
+    <pin polarity="Input" x="0" y="-112" name="B(15:0)" />
+    <pin polarity="Input" x="0" y="-368" name="CIN" />
+    <pin polarity="Output" x="320" y="-192" name="SUM(15:0)" />
+    <pin polarity="Output" x="320" y="-16" name="COUT" />
+    <graph>
+        <rect width="64" x="0" y="-284" height="24" />
+        <line x2="0" y1="-272" y2="-272" x1="64" />
+        <rect width="64" x="0" y="-124" height="24" />
+        <line x2="0" y1="-112" y2="-112" x1="64" />
+        <line x2="316" y1="-16" y2="-16" x1="160" />
+        <line x2="256" y1="-320" y2="-272" x1="64" />
+        <line x2="64" y1="-320" y2="-224" x1="64" />
+        <line x2="64" y1="-192" y2="-160" x1="112" />
+        <line x2="64" y1="-192" y2="-224" x1="112" />
+        <line x2="256" y1="-64" y2="-112" x1="64" />
+        <line x2="256" y1="-272" y2="-112" x1="256" />
+        <line x2="160" y1="-368" y2="-296" x1="160" />
+        <line x2="160" y1="-88" y2="-16" x1="160" />
+        <line x2="172" y1="-192" y2="-192" style="linewidth:W" x1="212" />
+        <line x2="192" y1="-212" y2="-172" style="linewidth:W" x1="192" />
+        <line x2="64" y1="-64" y2="-160" x1="64" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="-20" y="-304" type="pin A(15:0)" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="-20" y="-140" type="pin B(15:0)" />
+        <line x2="160" y1="-368" y2="-368" x1="0" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="16" y="-380" type="pin CIN" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="260" y="-36" type="pin COUT" />
+        <rect width="64" x="256" y="-204" height="24" />
+        <line x2="320" y1="-192" y2="-192" x1="256" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="376" y="-220" type="pin SUM(15:0)" />
+        <attrtext style="alignment:BCENTER;fontsize:56;fontname:Arial" attrname="SymbolName" x="176" y="-392" type="symbol" />
+    </graph>
+</symbol>

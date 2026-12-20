@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="add_4">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2019-6-28T12:42:2</timestamp>
+    <pin polarity="Input" x="0" y="-256" name="A(3:0)" />
+    <pin polarity="Input" x="0" y="-336" name="CIN" />
+    <pin polarity="Input" x="0" y="-96" name="B(3:0)" />
+    <pin polarity="Output" x="384" y="-176" name="SUM(3:0)" />
+    <pin polarity="Output" x="336" y="-16" name="COUT" />
+    <graph>
+        <rect width="80" x="0" y="-268" height="24" />
+        <line x2="80" y1="-256" y2="-256" x1="0" />
+        <line x2="176" y1="-336" y2="-336" x1="0" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="8" y="-284" type="pin A(3:0)" />
+        <rect width="80" x="0" y="-108" height="24" />
+        <line x2="80" y1="-96" y2="-96" x1="0" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="12" y="-124" type="pin B(3:0)" />
+        <rect width="112" x="272" y="-188" height="24" />
+        <line x2="384" y1="-176" y2="-176" x1="272" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="380" y="-204" type="pin SUM(3:0)" />
+        <line x2="272" y1="-240" y2="-112" x1="272" />
+        <line x2="80" y1="-240" y2="-304" x1="272" />
+        <line x2="80" y1="-304" y2="-224" x1="80" />
+        <line x2="80" y1="-208" y2="-228" x1="80" />
+        <line x2="128" y1="-208" y2="-176" x1="80" />
+        <line x2="80" y1="-176" y2="-144" x1="128" />
+        <line x2="80" y1="-144" y2="-48" x1="80" />
+        <line x2="272" y1="-48" y2="-112" x1="80" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="24" y="-352" type="pin CIN" />
+        <line x2="176" y1="-336" y2="-272" x1="176" />
+        <line x2="176" y1="-80" y2="-16" x1="176" />
+        <line x2="336" y1="-16" y2="-16" x1="176" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="328" y="-32" type="pin COUT" />
+        <attrtext style="alignment:BCENTER;fontsize:56;fontname:Arial" attrname="SymbolName" x="188" y="-348" type="symbol" />
+        <line x2="176" y1="-176" y2="-176" style="linewidth:W" x1="224" />
+        <line x2="200" y1="-152" y2="-200" style="linewidth:W" x1="200" />
+    </graph>
+</symbol>

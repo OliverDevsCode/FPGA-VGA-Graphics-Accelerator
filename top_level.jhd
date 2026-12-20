@@ -1,0 +1,5 @@
+MODULE top_level
+	SUBMODULE computer
+		INSTANCE COMP
+	SUBMODULE clock
+		INSTANCE XLXI_48

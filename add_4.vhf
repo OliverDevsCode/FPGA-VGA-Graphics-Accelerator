@@ -1,0 +1,178 @@
+--------------------------------------------------------------------------------
+-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--------------------------------------------------------------------------------
+--   ____  ____ 
+--  /   /\/   / 
+-- /___/  \  /    Vendor: Xilinx 
+-- \   \   \/     Version : 14.7
+--  \   \         Application : sch2hdl
+--  /   /         Filename : add_4.vhf
+-- /___/   /\     Timestamp : 11/29/2026 20:57:06
+-- \   \  /  \ 
+--  \___\/\___\ 
+--
+--Command: sch2hdl -sympath /home/sys1/Documents/VGA_3/VGA/ipcore_dir -intstyle ise -family spartan3e -flat -suppress -vhdl /home/sys1/Documents/VGA_3/VGA/add_4.vhf -w /home/sys1/Documents/VGA_3/VGA/SimpleCPU/add_4.sch
+--Design Name: add_4
+--Device: spartan3e
+--Purpose:
+--    This vhdl netlist is translated from an ECS schematic. It can be 
+--    synthesized and simulated, but it should not be modified. 
+--
+
+library ieee;
+use ieee.std_logic_1164.ALL;
+use ieee.numeric_std.ALL;
+library UNISIM;
+use UNISIM.Vcomponents.ALL;
+
+entity half_adder_MUSER_add_4 is
+   port ( A     : in    std_logic; 
+          B     : in    std_logic; 
+          CARRY : out   std_logic; 
+          SUM   : out   std_logic);
+end half_adder_MUSER_add_4;
+
+architecture BEHAVIORAL of half_adder_MUSER_add_4 is
+   attribute BOX_TYPE   : string ;
+   component AND2
+      port ( I0 : in    std_logic; 
+             I1 : in    std_logic; 
+             O  : out   std_logic);
+   end component;
+   attribute BOX_TYPE of AND2 : component is "BLACK_BOX";
+   
+   component XOR2
+      port ( I0 : in    std_logic; 
+             I1 : in    std_logic; 
+             O  : out   std_logic);
+   end component;
+   attribute BOX_TYPE of XOR2 : component is "BLACK_BOX";
+   
+begin
+   XLXI_1 : AND2
+      port map (I0=>B,
+                I1=>A,
+                O=>CARRY);
+   
+   XLXI_2 : XOR2
+      port map (I0=>B,
+                I1=>A,
+                O=>SUM);
+   
+end BEHAVIORAL;
+
+
+
+library ieee;
+use ieee.std_logic_1164.ALL;
+use ieee.numeric_std.ALL;
+library UNISIM;
+use UNISIM.Vcomponents.ALL;
+
+entity full_adder_MUSER_add_4 is
+   port ( A    : in    std_logic; 
+          B    : in    std_logic; 
+          Cin  : in    std_logic; 
+          Cout : out   std_logic; 
+          SUM  : out   std_logic);
+end full_adder_MUSER_add_4;
+
+architecture BEHAVIORAL of full_adder_MUSER_add_4 is
+   attribute BOX_TYPE   : string ;
+   signal XLXN_50 : std_logic;
+   signal XLXN_59 : std_logic;
+   signal XLXN_60 : std_logic;
+   component half_adder_MUSER_add_4
+      port ( A     : in    std_logic; 
+             B     : in    std_logic; 
+             CARRY : out   std_logic; 
+             SUM   : out   std_logic);
+   end component;
+   
+   component OR2
+      port ( I0 : in    std_logic; 
+             I1 : in    std_logic; 
+             O  : out   std_logic);
+   end component;
+   attribute BOX_TYPE of OR2 : component is "BLACK_BOX";
+   
+begin
+   XLXI_14 : half_adder_MUSER_add_4
+      port map (A=>A,
+                B=>B,
+                CARRY=>XLXN_59,
+                SUM=>XLXN_50);
+   
+   XLXI_15 : half_adder_MUSER_add_4
+      port map (A=>XLXN_50,
+                B=>Cin,
+                CARRY=>XLXN_60,
+                SUM=>SUM);
+   
+   XLXI_16 : OR2
+      port map (I0=>XLXN_60,
+                I1=>XLXN_59,
+                O=>Cout);
+   
+end BEHAVIORAL;
+
+
+
+library ieee;
+use ieee.std_logic_1164.ALL;
+use ieee.numeric_std.ALL;
+library UNISIM;
+use UNISIM.Vcomponents.ALL;
+
+entity add_4 is
+   port ( A    : in    std_logic_vector (3 downto 0); 
+          B    : in    std_logic_vector (3 downto 0); 
+          CIN  : in    std_logic; 
+          COUT : out   std_logic; 
+          SUM  : out   std_logic_vector (3 downto 0));
+end add_4;
+
+architecture BEHAVIORAL of add_4 is
+   signal C0   : std_logic;
+   signal C1   : std_logic;
+   signal C2   : std_logic;
+   component full_adder_MUSER_add_4
+      port ( A    : in    std_logic; 
+             B    : in    std_logic; 
+             Cin  : in    std_logic; 
+             SUM  : out   std_logic; 
+             Cout : out   std_logic);
+   end component;
+   
+begin
+   FA0 : full_adder_MUSER_add_4
+      port map (A=>A(0),
+                B=>B(0),
+                Cin=>CIN,
+                Cout=>C0,
+                SUM=>SUM(0));
+   
+   FA1 : full_adder_MUSER_add_4
+      port map (A=>A(1),
+                B=>B(1),
+                Cin=>C0,
+                Cout=>C1,
+                SUM=>SUM(1));
+   
+   FA2 : full_adder_MUSER_add_4
+      port map (A=>A(2),
+                B=>B(2),
+                Cin=>C1,
+                Cout=>C2,
+                SUM=>SUM(2));
+   
+   FA3 : full_adder_MUSER_add_4
+      port map (A=>A(3),
+                B=>B(3),
+                Cin=>C2,
+                Cout=>COUT,
+                SUM=>SUM(3));
+   
+end BEHAVIORAL;
+
+

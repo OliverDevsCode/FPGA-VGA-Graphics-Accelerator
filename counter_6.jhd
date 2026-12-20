@@ -1,0 +1,3 @@
+MODULE counter_6
+	SUBMODULE counter_8
+		INSTANCE XLXI_2

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="nor_8">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2019-8-13T12:27:22</timestamp>
+    <pin polarity="Input" x="0" y="-64" name="A(7:0)" />
+    <pin polarity="Output" x="304" y="-64" name="Z" />
+    <graph>
+        <attrtext style="alignment:BCENTER;fontsize:56;fontname:Arial" attrname="SymbolName" x="144" y="-116" type="symbol" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="0" y="-88" type="pin A(7:0)" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="280" y="-76" type="pin Z" />
+        <rect width="80" x="0" y="-76" height="24" />
+        <line x2="80" y1="-64" y2="-64" x1="0" />
+        <line x2="244" y1="-64" y2="-64" x1="304" />
+        <arc ex="64" ey="-112" sx="64" sy="-16" r="56" cx="32" cy="-64" />
+        <line x2="80" y1="-112" y2="-112" x1="144" />
+        <line x2="80" y1="-16" y2="-16" x1="144" />
+        <arc ex="224" ey="-64" sx="144" sy="-16" r="88" cx="148" cy="-104" />
+        <arc ex="144" ey="-112" sx="224" sy="-64" r="88" cx="148" cy="-24" />
+        <circle r="10" cx="234" cy="-62" />
+        <line x2="64" y1="-112" y2="-112" x1="88" />
+        <line x2="68" y1="-16" y2="-16" x1="88" />
+    </graph>
+</symbol>

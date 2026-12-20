@@ -1,0 +1,607 @@
+Release 14.7 Map P.20131013 (lin64)
+Xilinx Mapping Report File for Design 'top_level'
+
+Design Information
+------------------
+Command Line   : map -intstyle ise -p xc3s500e-fg320-5 -cm area -ir off -pr off
+-c 100 -o top_level_map.ncd top_level.ngd top_level.pcf 
+Target Device  : xc3s500e
+Target Package : fg320
+Target Speed   : -5
+Mapper Version : spartan3e -- $Revision: 1.55 $
+Mapped Date    : Mon Nov 30 19:45:19 2026
+
+Design Summary
+--------------
+Number of errors:      0
+Number of warnings:    0
+Logic Utilization:
+  Number of Slice Flip Flops:           131 out of   9,312    1%
+  Number of 4 input LUTs:               312 out of   9,312    3%
+Logic Distribution:
+  Number of occupied Slices:            193 out of   4,656    4%
+    Number of Slices containing only related logic:     193 out of     193 100%
+    Number of Slices containing unrelated logic:          0 out of     193   0%
+      *See NOTES below for an explanation of the effects of unrelated logic.
+  Total Number of 4 input LUTs:         319 out of   9,312    3%
+    Number used as logic:               312
+    Number used as a route-thru:          7
+
+  The Slice Logic Distribution report is not meaningful if the design is
+  over-mapped for a non-slice resource or if Placement fails.
+
+  Number of bonded IOBs:                  9 out of     232    3%
+  Number of RAMB16s:                     11 out of      20   55%
+  Number of BUFGMUXs:                     3 out of      24   12%
+  Number of DCMs:                         1 out of       4   25%
+
+  Number of RPM macros:            4
+Average Fanout of Non-Clock Nets:                3.64
+
+Peak Memory Usage:  586 MB
+Total REAL time to MAP completion:  1 secs 
+Total CPU time to MAP completion:   1 secs 
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Table of Contents
+-----------------
+Section 1 - Errors
+Section 2 - Warnings
+Section 3 - Informational
+Section 4 - Removed Logic Summary
+Section 5 - Removed Logic
+Section 6 - IOB Properties
+Section 7 - RPMs
+Section 8 - Guide Report
+Section 9 - Area Group and Partition Summary
+Section 10 - Timing Report
+Section 11 - Configuration String Information
+Section 12 - Control Set Information
+Section 13 - Utilization by Hierarchy
+
+Section 1 - Errors
+------------------
+
+Section 2 - Warnings
+--------------------
+
+Section 3 - Informational
+-------------------------
+INFO:LIT:243 - Logical network COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/OFL has no
+   load.
+INFO:LIT:395 - The above info message is repeated 1 more times for the following
+   (max. 5 shown):
+   COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/OFL
+   To see the details of these info messages, please use the -detail switch.
+INFO:MapLib:562 - No environment variables are currently set.
+INFO:MapLib:159 - Net Timing constraints on signal CLK_50MHz are pushed forward
+   through input buffer.
+INFO:PhysDesignRules:772 - To achieve optimal frequency synthesis performance
+   with the CLKFX and CLKFX180 outputs of the DCM comp XLXI_48/DCM_SP_INST,
+   consult the device Interactive Data Sheet.
+
+Section 4 - Removed Logic Summary
+---------------------------------
+ 102 block(s) removed
+ 165 block(s) optimized away
+  71 signal(s) removed
+
+Section 5 - Removed Logic
+-------------------------
+
+The trimmed logic report below shows the logic removed from your design due to
+sourceless or loadless signals, and VCC or ground connections.  If the removal
+of a signal or symbol results in the subsequent removal of an additional signal
+or symbol, the message explaining that second removal will be indented.  This
+indentation will be repeated as a chain of related logic is removed.
+
+To quickly locate the original cause for the removal of a chain of logic, look
+above the place where that logic is listed in the trimming report, then locate
+the lines that are least indented (begin at the leftmost edge).
+
+Loadless block "COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA3/XLXI_16" (OR) removed.
+ The signal "COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA3/XLXN_60" is loadless and has been
+removed.
+  Loadless block "COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA3/XLXI_15/XLXI_1" (AND) removed.
+ The signal "COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA3/XLXN_59" is loadless and has been
+removed.
+  Loadless block "COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA3/XLXI_14/XLXI_1" (AND) removed.
+Loadless block "COMP/CPU/XLXI_5/XLXI_39/XLXI_86/XLXI_2/FA3/XLXI_16" (OR)
+removed.
+ The signal "COMP/CPU/XLXI_5/XLXI_39/XLXI_86/XLXI_2/FA3/XLXN_60" is loadless and
+has been removed.
+  Loadless block "COMP/CPU/XLXI_5/XLXI_39/XLXI_86/XLXI_2/FA3/XLXI_15/XLXI_1" (AND)
+removed.
+ The signal "COMP/CPU/XLXI_5/XLXI_39/XLXI_86/XLXI_2/FA3/XLXN_59" is loadless and
+has been removed.
+  Loadless block "COMP/CPU/XLXI_5/XLXI_39/XLXI_86/XLXI_2/FA3/XLXI_14/XLXI_1" (AND)
+removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_11" (BUF) removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_13" (AND) removed.
+ The signal "COMP/CPU/XLXI_8/XLXN_58" is loadless and has been removed.
+  Loadless block "COMP/CPU/XLXI_8/XLXI_12" (OR) removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_97/XLXI_52" (AND) removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_97/XLXI_53" (AND) removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_97/XLXI_54" (AND) removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_97/XLXI_55" (AND) removed.
+Loadless block "COMP/CPU/XLXI_8/XLXI_97/XLXI_65" (AND) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_1/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_1/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_1/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<0>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_1/XLXI_41" (FF) removed.
+     The signal "COMP/GPIO_A/XLXN_19" is loadless and has been removed.
+      Loadless block "COMP/GPIO_A/XLXI_68" (AND) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_1/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_1/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_1/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_1/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_2/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_2/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_2/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<1>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_1/XLXI_42" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_2/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_2/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_2/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_2/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_3/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_3/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_3/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<3>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_1/XLXI_44" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_3/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_3/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_3/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_3/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_4/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_4/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_4/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<2>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_1/XLXI_43" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_4/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_4/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_4/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_4/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_5/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_5/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_5/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<4>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_2/XLXI_41" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_5/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_5/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_5/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_5/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_6/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_6/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_6/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<5>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_2/XLXI_42" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_6/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_6/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_6/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_6/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_7/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_7/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_7/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<6>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_2/XLXI_43" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_7/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_7/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_7/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_7/XLXI_19" (BUF) removed.
+Loadless block "COMP/GPIO_A/XLXI_67/XLXI_8/XLXI_18" (OR) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_8/XLXN_8" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_8/XLXI_20" (AND) removed.
+   The signal "COMP/PORT_A_O<7>" is loadless and has been removed.
+    Loadless block "COMP/GPIO_A/XLXI_1/XLXI_2/XLXI_44" (FF) removed.
+ The signal "COMP/GPIO_A/XLXI_67/XLXI_8/XLXN_7" is loadless and has been removed.
+  Loadless block "COMP/GPIO_A/XLXI_67/XLXI_8/XLXI_17" (AND) removed.
+   The signal "COMP/GPIO_A/XLXI_67/XLXI_8/XLXN_79" is loadless and has been
+removed.
+    Loadless block "COMP/GPIO_A/XLXI_67/XLXI_8/XLXI_19" (BUF) removed.
+Loadless block "COMP/XLXI_41/XLXI_124/XLXI_2/XLXI_44" (FF) removed.
+Loadless block "COMP/XLXI_41/XLXI_13/XLXI_54/XLXI_5/XLXI_4" (BUF) removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXI_15/XLXI_2"
+(XOR) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/C0" is loadless and has
+been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA0/XLXI_16" (OR)
+removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA0/XLXN_60" is loadless
+and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA0/XLXI_15/XLXI_1"
+(AND) removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA0/XLXN_59" is loadless
+and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA0/XLXI_14/XLXI_1"
+(AND) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXN_50" is loadless
+and has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXI_14/XLXI_2"
+(XOR) removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXI_15/XLXI_2"
+(XOR) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/C1" is loadless and has
+been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXI_16" (OR)
+removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXN_60" is loadless
+and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXI_15/XLXI_1"
+(AND) removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXN_59" is loadless
+and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA1/XLXI_14/XLXI_1"
+(AND) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXN_50" is loadless
+and has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXI_14/XLXI_2"
+(XOR) removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXI_15/XLXI_2"
+(XOR) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/C2" is loadless and has
+been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXI_16" (OR)
+removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXN_60" is loadless
+and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXI_15/XLXI_1"
+(AND) removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXN_59" is loadless
+and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA2/XLXI_14/XLXI_1"
+(AND) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXN_50" is loadless
+and has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXI_14/XLXI_2"
+(XOR) removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXI_16" (OR)
+removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXN_60" is loadless
+and has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXI_15/XLXI_1"
+(AND) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXN_59" is loadless
+and has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_2/FA3/XLXI_14/XLXI_1"
+(AND) removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA3/XLXI_16" (OR) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA3/XLXN_60" is loadless and
+has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA3/XLXI_15/XLXI_1" (AND)
+removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA3/XLXN_59" is loadless and
+has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA3/XLXI_14/XLXI_1" (AND)
+removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA3/XLXI_16"
+(OR) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA3/XLXN_60" is
+loadless and has been removed.
+  Loadless block
+"COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA3/XLXI_15/XLXI_1" (AND)
+removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA3/XLXN_59" is
+loadless and has been removed.
+  Loadless block
+"COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA3/XLXI_14/XLXI_1" (AND)
+removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXI_15/XLXI_2" (XOR)
+removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/C2" is loadless and has been
+removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA2/XLXI_16" (OR) removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA2/XLXN_60" is loadless and
+has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA2/XLXI_15/XLXI_1" (AND)
+removed.
+   The signal "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA2/XLXN_59" is loadless and
+has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA2/XLXI_14/XLXI_1" (AND)
+removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXN_50" is loadless and
+has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXI_14/XLXI_2" (XOR)
+removed.
+   The signal "COMP/XLXI_41/XLXN_117<7>" is loadless and has been removed.
+    Loadless block "COMP/XLXI_41/XLXI_3/XLXI_2/XLXI_44" (FF) removed.
+Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXI_16" (OR) removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXN_60" is loadless and
+has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXI_15/XLXI_1" (AND)
+removed.
+ The signal "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXN_59" is loadless and
+has been removed.
+  Loadless block "COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA3/XLXI_14/XLXI_1" (AND)
+removed.
+Loadless block "COMP/XLXI_41/XLXI_4/XLXI_1/XLXI_44" (FF) removed.
+Loadless block "COMP/XLXI_41/XLXI_4/XLXI_2/XLXI_41" (FF) removed.
+Loadless block "COMP/XLXI_41/XLXI_4/XLXI_2/XLXI_42" (FF) removed.
+Loadless block "COMP/XLXI_41/XLXI_4/XLXI_2/XLXI_43" (FF) removed.
+Loadless block "COMP/XLXI_41/XLXI_4/XLXI_2/XLXI_44" (FF) removed.
+The signal "COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/CO" is sourceless and has been
+removed.
+ Sourceless block "COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/I_36_375" (XOR) removed.
+  The signal "COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/OFL" is sourceless and has been
+removed.
+The signal "COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/dummy" is sourceless and has
+been removed.
+The signal "COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/CO" is sourceless and has been
+removed.
+ Sourceless block "COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/I_36_375" (XOR) removed.
+  The signal "COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/OFL" is sourceless and has been
+removed.
+The signal "COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/dummy" is sourceless and has been
+removed.
+The signal "COMP/CPU/XLXI_9/XLXI_1/dummy" is sourceless and has been removed.
+The signal "COMP/XLXI_41/XLXI_36/N0" is sourceless and has been removed.
+Unused block "COMP/CPU/XLXI_9/XLXI_1/XST_GND" (ZERO) removed.
+Unused block "COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/XST_GND" (ZERO) removed.
+Unused block "COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/XST_GND" (ZERO) removed.
+Unused block "COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_8/I_36_64" (MUX) removed.
+Unused block "COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_8/I_36_64" (MUX) removed.
+
+Optimized Block(s):
+TYPE 		BLOCK
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_1/FA0/XLXI_14/XLXI_1
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_1/FA1/XLXI_14/XLXI_1
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_1/FA2/XLXI_14/XLXI_1
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_1/FA3/XLXI_14/XLXI_1
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA0/XLXI_14/XLXI_1
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA1/XLXI_14/XLXI_1
+AND2 		COMP/CPU/XLXI_1/XLXI_2/XLXI_2/FA2/XLXI_14/XLXI_1
+BUF 		COMP/CPU/XLXI_16/XLXI_1
+BUF 		COMP/CPU/XLXI_16/XLXI_2
+BUF 		COMP/CPU/XLXI_16/XLXI_3
+BUF 		COMP/CPU/XLXI_16/XLXI_4
+BUF 		COMP/MUX/XLXI_17/XLXI_4/XLXI_1
+BUF 		COMP/MUX/XLXI_17/XLXI_4/XLXI_2
+BUF 		COMP/MUX/XLXI_17/XLXI_4/XLXI_3
+BUF 		COMP/MUX/XLXI_17/XLXI_4/XLXI_4
+BUF 		COMP/MUX/XLXI_17/XLXI_5/XLXI_1
+BUF 		COMP/MUX/XLXI_17/XLXI_5/XLXI_2
+BUF 		COMP/MUX/XLXI_17/XLXI_5/XLXI_3
+BUF 		COMP/MUX/XLXI_17/XLXI_5/XLXI_4
+BUF 		COMP/MUX/XLXI_18/XLXI_4/XLXI_2
+BUF 		COMP/MUX/XLXI_18/XLXI_4/XLXI_3
+BUF 		COMP/MUX/XLXI_18/XLXI_4/XLXI_4
+BUF 		COMP/MUX/XLXI_18/XLXI_5/XLXI_1
+BUF 		COMP/MUX/XLXI_18/XLXI_5/XLXI_2
+BUF 		COMP/MUX/XLXI_18/XLXI_5/XLXI_3
+BUF 		COMP/MUX/XLXI_18/XLXI_5/XLXI_4
+BUF 		COMP/MUX/XLXI_25/XLXI_4/XLXI_1
+BUF 		COMP/MUX/XLXI_25/XLXI_4/XLXI_2
+BUF 		COMP/MUX/XLXI_25/XLXI_4/XLXI_3
+BUF 		COMP/MUX/XLXI_25/XLXI_4/XLXI_4
+BUF 		COMP/MUX/XLXI_25/XLXI_5/XLXI_1
+BUF 		COMP/MUX/XLXI_25/XLXI_5/XLXI_2
+BUF 		COMP/MUX/XLXI_25/XLXI_5/XLXI_3
+BUF 		COMP/MUX/XLXI_25/XLXI_5/XLXI_4
+BUF 		COMP/MUX/XLXI_26/XLXI_4/XLXI_1
+BUF 		COMP/MUX/XLXI_26/XLXI_4/XLXI_2
+BUF 		COMP/MUX/XLXI_26/XLXI_4/XLXI_3
+BUF 		COMP/MUX/XLXI_26/XLXI_4/XLXI_4
+BUF 		COMP/MUX/XLXI_26/XLXI_5/XLXI_1
+BUF 		COMP/MUX/XLXI_26/XLXI_5/XLXI_2
+BUF 		COMP/MUX/XLXI_26/XLXI_5/XLXI_3
+BUF 		COMP/MUX/XLXI_26/XLXI_5/XLXI_4
+AND2 		COMP/MUX/XLXI_3/XLXI_2/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_25/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_26/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_27/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_28/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_29/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_3/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_30/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_31/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_32/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_4/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_5/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_6/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_7/XLXI_20
+AND2 		COMP/MUX/XLXI_3/XLXI_8/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_1/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_2/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_25/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_26/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_27/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_28/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_29/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_3/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_30/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_31/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_32/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_4/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_5/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_6/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_7/XLXI_20
+AND2 		COMP/MUX/XLXI_4/XLXI_8/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_1/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_2/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_25/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_26/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_27/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_28/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_29/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_3/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_30/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_31/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_32/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_4/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_5/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_6/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_7/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_14/XLXI_12/XLXI_8/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_1/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_2/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_25/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_26/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_27/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_28/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_29/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_3/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_30/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_31/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_32/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_4/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_5/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_6/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_7/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_13/XLXI_3/XLXI_12/XLXI_8/XLXI_20
+GND 		COMP/XLXI_41/XLXI_136/XLXI_1/XST_GND
+VCC 		COMP/XLXI_41/XLXI_136/XLXI_1/XST_VCC
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA0/XLXI_15/XLXI_1
+OR2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA0/XLXI_16
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA1/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA1/XLXI_15/XLXI_1
+OR2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA1/XLXI_16
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA2/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA2/XLXI_15/XLXI_1
+OR2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA2/XLXI_16
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA3/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA3/XLXI_15/XLXI_1
+OR2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_1/FA3/XLXI_16
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA0/XLXI_15/XLXI_1
+OR2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA0/XLXI_16
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA1/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA1/XLXI_15/XLXI_1
+OR2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA1/XLXI_16
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_1/XLXI_2/FA2/XLXI_15/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_1/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_1/FA1/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_1/FA2/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_10/XLXI_2/XLXI_1/FA3/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_1/FA0/XLXI_15/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_1/FA3/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA1/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_39/XLXI_2/FA2/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_1/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_1/FA1/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_1/FA2/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_1/FA3/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA1/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_2/XLXI_2/FA2/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_1/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_2/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_3/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_4/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_5/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_6/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_7/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_4/XLXI_2/XLXI_3/XLXI_8/XLXI_20
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_1/FA0/XLXI_15/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_1/FA3/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA0/XLXI_14/XLXI_1
+AND2 		COMP/XLXI_41/XLXI_136/XLXI_40/XLXI_2/FA1/XLXI_14/XLXI_1
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_1/XLXI_42
+   optimized to 0
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_1/XLXI_43
+   optimized to 0
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_1/XLXI_44
+   optimized to 0
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_2/XLXI_41
+   optimized to 0
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_2/XLXI_42
+   optimized to 0
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_2/XLXI_43
+   optimized to 0
+FDCE 		COMP/XLXI_41/XLXI_144/XLXI_2/XLXI_44
+   optimized to 0
+GND 		COMP/XLXI_41/XLXI_36/XST_GND
+VCC 		COMP/XLXI_41/XLXI_36/XST_VCC
+GND 		XST_GND
+VCC 		XST_VCC
+
+To enable printing of redundant blocks removed and signals merged, set the
+detailed map report option and rerun map.
+
+Section 6 - IOB Properties
+--------------------------
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+| IOB Name                           | Type             | Direction | IO Standard          | Diff  | Drive    | Slew | Reg (s)      | Resistor | IOB      |
+|                                    |                  |           |                      | Term  | Strength | Rate |              |          | Delay    |
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+| CLK_50MHz                          | IBUF             | INPUT     | LVCMOS33             |       |          |      |              |          | 0 / 0    |
+| CLR                                | IBUF             | INPUT     | LVTTL                |       |          |      |              | PULLDOWN | 0 / 0    |
+| TP0                                | IOB              | OUTPUT    | LVTTL                |       | 8        | SLOW |              |          | 0 / 0    |
+| TP1                                | IOB              | OUTPUT    | LVTTL                |       | 8        | SLOW |              |          | 0 / 0    |
+| VGA_BLUE                           | IOB              | OUTPUT    | LVTTL                |       | 8        | FAST |              |          | 0 / 0    |
+| VGA_GREEN                          | IOB              | OUTPUT    | LVTTL                |       | 8        | FAST |              |          | 0 / 0    |
+| VGA_HSYNC                          | IOB              | OUTPUT    | LVTTL                |       | 8        | FAST |              |          | 0 / 0    |
+| VGA_RED                            | IOB              | OUTPUT    | LVTTL                |       | 8        | FAST |              |          | 0 / 0    |
+| VGA_VSYNC                          | IOB              | OUTPUT    | LVTTL                |       | 8        | FAST |              |          | 0 / 0    |
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+Section 7 - RPMs
+----------------
+COMP_CPU_XLXI_8_XLXI_95_1               
+COMP_CPU_XLXI_9_XLXI_1_0                
+COMP_XLXI_41_XLXI_13_XLXI_14_XLXI_8_0   
+COMP_XLXI_41_XLXI_13_XLXI_3_XLXI_8_0    
+
+Section 8 - Guide Report
+------------------------
+Guide not run on this design.
+
+Section 9 - Area Group and Partition Summary
+--------------------------------------------
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+Area Group Information
+----------------------
+
+  No area groups were found in this design.
+
+----------------------
+
+Section 10 - Timing Report
+--------------------------
+This design was not run using timing mode.
+
+Section 11 - Configuration String Details
+-----------------------------------------
+Use the "-detail" map option to print out Configuration Strings
+
+Section 12 - Control Set Information
+------------------------------------
+No control set information for this architecture.
+
+Section 13 - Utilization by Hierarchy
+-------------------------------------
+Use the "-detail" map option to print out the Utilization by Hierarchy section.

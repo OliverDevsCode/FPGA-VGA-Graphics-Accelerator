@@ -1,0 +1,5 @@
+MODULE control_logic
+	SUBMODULE ring_counter_3
+		INSTANCE XLXI_88
+	SUBMODULE onehot_decoder_16
+		INSTANCE XLXI_97

@@ -1,0 +1,10 @@
+ADDRESS_SPACE mem RAMB16 [0x00000000:0x00001FFF]
+  BUS_BLOCK
+    computer/MEMORY/mem_A/ram_module [  3:0] LOC = X2Y26; 
+    computer/MEMORY/mem_B/ram_module [  7:4] LOC = X2Y28;
+    computer/MEMORY/mem_C/ram_module [ 11:8] LOC = X2Y27;
+    computer/MEMORY/mem_D/ram_module [15:12] LOC = X2Y29;	 
+  END_BUS_BLOCK;
+END_ADDRESS_SPACE;
+
+    

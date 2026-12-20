@@ -1,0 +1,2 @@
+select figure at 555 1232 8 -wires -sn=1
+select figure at 1280 1620 8 -wires -sn=1

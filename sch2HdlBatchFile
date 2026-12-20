@@ -1,0 +1,1 @@
+sch2hdl,-sympath,/home/sys1/Documents/VGA_3/VGA/ipcore_dir,-intstyle,ise,-family,spartan3e,-flat,-suppress,-vhdl,/home/sys1/Documents/VGA_3/VGA/computer.vhf,-w,/home/sys1/Documents/VGA_3/VGA/SimpleCPU/computer.sch

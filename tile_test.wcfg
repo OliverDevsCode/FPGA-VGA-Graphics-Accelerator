@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/sys1/Documents/VGA_3/VGA/tile_engine_tile_engine_sch_tb_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="numeric_std" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_textio" />
+            <top_module name="std_logic_unsigned" />
+            <top_module name="textio" />
+            <top_module name="tile_engine_tile_engine_sch_tb" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/clr" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clr</obj_property>
+      <obj_property name="ObjectShortName">clr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/command" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">command</obj_property>
+      <obj_property name="ObjectShortName">command</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/colour" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">colour[7:0]</obj_property>
+      <obj_property name="ObjectShortName">colour[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/tile_addr" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">tile_addr[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tile_addr[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/x_pos" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">x_pos[7:0]</obj_property>
+      <obj_property name="ObjectShortName">x_pos[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/y_pos" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">y_pos[7:0]</obj_property>
+      <obj_property name="ObjectShortName">y_pos[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/addr_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">addr_out[14:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_out[14:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/draw_tile" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">draw_tile</obj_property>
+      <obj_property name="ObjectShortName">draw_tile</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/rgb_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">rgb_out[2:0]</obj_property>
+      <obj_property name="ObjectShortName">rgb_out[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/x0" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">x0</obj_property>
+      <obj_property name="ObjectShortName">x0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/y0" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">y0</obj_property>
+      <obj_property name="ObjectShortName">y0</obj_property>
+   </wvobject>
+   <wvobject fp_name="group29" type="group">
+      <obj_property name="label">adder_x</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_39/a" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">a[7:0]</obj_property>
+         <obj_property name="ObjectShortName">a[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_39/sum" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">sum[7:0]</obj_property>
+         <obj_property name="ObjectShortName">sum[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group32" type="group">
+      <obj_property name="label">adder_y</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_40/a" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">a[7:0]</obj_property>
+         <obj_property name="ObjectShortName">a[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_40/sum" type="array" db_ref_id="1">
+         <obj_property name="ElementShortName">sum[7:0]</obj_property>
+         <obj_property name="ObjectShortName">sum[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="divider34" type="divider">
+      <obj_property name="label">COUNTER</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_4/q_out" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">q_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">q_out[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/smiley" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">smiley[0:63]</obj_property>
+      <obj_property name="ObjectShortName">smiley[0:63]</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider110" type="divider">
+      <obj_property name="label">TILE_ROM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">128 128 255</obj_property>
+      <obj_property name="TextColor">230 230 230</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_1/addra" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">addra[12:0]</obj_property>
+      <obj_property name="ObjectShortName">addra[12:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tile_engine_tile_engine_sch_tb/UUT/XLXI_1/douta" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">douta[0:0]</obj_property>
+      <obj_property name="ObjectShortName">douta[0:0]</obj_property>
+   </wvobject>
+</wave_config>

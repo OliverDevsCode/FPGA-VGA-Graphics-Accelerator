@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="control_logic">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2019-8-13T11:13:10</timestamp>
+    <pin polarity="Output" x="384" y="-688" name="IR_EN" />
+    <pin polarity="Output" x="384" y="-624" name="PC_EN" />
+    <pin polarity="Output" x="384" y="-576" name="PC_LD" />
+    <pin polarity="Input" x="0" y="-688" name="D(3:0)" />
+    <pin polarity="Input" x="0" y="-592" name="CLK" />
+    <pin polarity="Input" x="0" y="-544" name="CLR" />
+    <pin polarity="Output" x="384" y="-512" name="ACC_EN" />
+    <pin polarity="Output" x="384" y="-464" name="ACC_CTL2" />
+    <pin polarity="Output" x="384" y="-416" name="ACC_CTL1" />
+    <pin polarity="Output" x="384" y="-368" name="ACC_CTL0" />
+    <pin polarity="Output" x="384" y="-304" name="ADDR_SEL" />
+    <pin polarity="Output" x="384" y="-256" name="DATA_SEL" />
+    <pin polarity="Output" x="384" y="-192" name="RAM_EN" />
+    <pin polarity="Output" x="384" y="-144" name="RAM_WR" />
+    <pin polarity="Output" x="384" y="-96" name="ROM_EN" />
+    <pin polarity="Input" x="0" y="-96" name="Z" />
+    <graph>
+        <rect width="256" x="64" y="-720" height="672" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-688" type="pin IR_EN" />
+        <line x2="384" y1="-688" y2="-688" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-624" type="pin PC_EN" />
+        <line x2="384" y1="-624" y2="-624" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-576" type="pin PC_LD" />
+        <line x2="384" y1="-576" y2="-576" x1="320" />
+        <attrtext style="alignment:BCENTER;fontsize:56;fontname:Arial" attrname="SymbolName" x="192" y="-736" type="symbol" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-688" type="pin D(3:0)" />
+        <rect width="64" x="0" y="-700" height="24" />
+        <line x2="0" y1="-688" y2="-688" x1="64" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-592" type="pin CLK" />
+        <line x2="0" y1="-592" y2="-592" x1="64" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-544" type="pin CLR" />
+        <line x2="0" y1="-544" y2="-544" x1="64" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-512" type="pin ACC_EN" />
+        <line x2="384" y1="-512" y2="-512" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-464" type="pin ACC_CTL2" />
+        <line x2="384" y1="-464" y2="-464" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-416" type="pin ACC_CTL1" />
+        <line x2="384" y1="-416" y2="-416" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-368" type="pin ACC_CTL0" />
+        <line x2="384" y1="-368" y2="-368" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-304" type="pin ADDR_SEL" />
+        <line x2="384" y1="-304" y2="-304" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-256" type="pin DATA_SEL" />
+        <line x2="384" y1="-256" y2="-256" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-192" type="pin RAM_EN" />
+        <line x2="384" y1="-192" y2="-192" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-144" type="pin RAM_WR" />
+        <line x2="384" y1="-144" y2="-144" x1="320" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="312" y="-96" type="pin ROM_EN" />
+        <line x2="384" y1="-96" y2="-96" x1="320" />
+        <line x2="64" y1="-96" y2="-96" x1="0" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="88" y="-96" type="pin Z" />
+    </graph>
+</symbol>

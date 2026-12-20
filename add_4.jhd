@@ -1,0 +1,9 @@
+MODULE add_4
+	SUBMODULE full_adder
+		INSTANCE FA0
+	SUBMODULE full_adder
+		INSTANCE FA1
+	SUBMODULE full_adder
+		INSTANCE FA2
+	SUBMODULE full_adder
+		INSTANCE FA3
