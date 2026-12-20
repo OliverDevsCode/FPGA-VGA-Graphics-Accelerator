@@ -3,7 +3,7 @@
 A custom VGA graphics accelerator for the Simple CPU v1a, designed using Xilinx ISE schematic capture for the Spartan-3E FPGA.
 
 ## Technical Specifications
-- *160px × 120px (19,200 addressable pixels)
+- 160px × 120px (19,200 addressable pixels)
 - 3 bit colour depth
 - 60 Hz refresh rate
 - Upscales to 640px * 480px (4px × 4px blocks) 
