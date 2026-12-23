@@ -195,5 +195,5 @@ This project builds on **Simple CPU v1a** by M.Freeman, released under
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The Simple CPU files are
 included, and modified, with the author's permission. They remain under their original license.
 
-My own modules (VGA controller, VGA interface and tile engine) are released under the [MIT] license.
+My own modules (VGA controller, VGA interface and tile engine) are released under the MIT license.
 
